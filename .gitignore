@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Test outputs
+*.txt
+!requirements.txt
+
+# Archives (processed files)
+Archiv/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# EXE (too large for git, rebuild with PyInstaller)
+*.exe
